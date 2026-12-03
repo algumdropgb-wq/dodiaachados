@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-03T17:50:32.999Z",
+ "atualizado": "2026-12-03T17:55:56.376Z",
  "slots": [
   {
    "slot": "2026-12-03 12:00",
    "formato": "foto",
-   "status": "aguardando",
+   "status": "perdido",
    "atual": {
     "id": "4297d383",
     "categoria": "Eletrônicos",
