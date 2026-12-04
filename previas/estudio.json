@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T17:54:20.583Z",
+ "atualizado": "2026-12-04T23:01:33.546Z",
  "slots": [
   {
    "slot": "2026-12-04 12:00",
@@ -16,7 +16,7 @@
   {
    "slot": "2026-12-04 20:00",
    "formato": "foto",
-   "status": "aguardando",
+   "status": "postado",
    "atual": {
     "id": "088df61d",
     "categoria": "Eletrônicos",
