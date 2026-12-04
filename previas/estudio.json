@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-04T17:48:51.998Z",
+ "atualizado": "2026-12-04T17:53:47.767Z",
  "slots": [
   {
    "slot": "2026-12-04 12:00",
    "formato": "foto",
-   "status": "aguardando",
+   "status": "perdido",
    "atual": {
     "id": "de24bd58",
     "categoria": "Para Eles",
