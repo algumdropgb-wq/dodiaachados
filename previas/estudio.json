@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T15:10:02.678Z",
+ "atualizado": "2026-12-08T23:01:44.343Z",
  "slots": [
   {
    "slot": "2026-12-08 12:00",
@@ -16,7 +16,7 @@
   {
    "slot": "2026-12-08 20:00",
    "formato": "duelo",
-   "status": "aguardando",
+   "status": "postado",
    "atual": {
     "id": "cf799651",
     "categoria": "Eletrônicos",
