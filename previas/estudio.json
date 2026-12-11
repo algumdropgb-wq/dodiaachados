@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-11T15:07:16.544Z",
+ "atualizado": "2026-12-11T15:10:23.479Z",
  "slots": [
   {
    "slot": "2026-12-11 12:00",
    "formato": "video",
-   "status": "aguardando",
+   "status": "pausado",
    "atual": {
     "id": "446878f3",
     "categoria": "Para Eles",
