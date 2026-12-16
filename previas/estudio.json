@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-16T13:19:48.219Z",
+ "atualizado": "2026-12-16T13:44:03.057Z",
  "slots": [
   {
    "slot": "2026-12-16 08:00",
    "formato": "video",
-   "status": "aguardando",
+   "status": "pulado",
    "atual": {
     "id": "6100630e",
     "categoria": "Casa e Decor",
