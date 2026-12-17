@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T11:29:30.076Z",
+ "atualizado": "2026-12-17T18:01:32.155Z",
  "slots": [
   {
    "slot": "2026-12-17 08:00",
@@ -16,7 +16,7 @@
   {
    "slot": "2026-12-17 15:00",
    "formato": "carrossel",
-   "status": "aguardando",
+   "status": "postado",
    "atual": {
     "id": "39fbca4a",
     "categoria": "Top 5",
