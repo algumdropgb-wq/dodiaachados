@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T01:53:51.392Z",
+ "atualizado": "2026-12-17T02:16:31.914Z",
  "slots": [
   {
    "slot": "2026-12-16 08:00",
@@ -40,7 +40,7 @@
   {
    "slot": "2026-12-16 22:00",
    "formato": "duelo",
-   "status": "aguardando",
+   "status": "postado",
    "atual": {
     "id": "19c2885e",
     "categoria": "Saúde",
